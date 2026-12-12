@@ -2,7 +2,7 @@
 
 I build data pipelines for financial systems. My favorite part is tracing a number on a screen back to the events that produced it.
 
-[Order book · 40s](#liquidityiq) · [Payment reconciliation · 54s](#aegislake) · [Fund pricing and Power BI](#two-more-investigations)
+[Order book · 40s](#user-content-liquidityiq) · [Payment reconciliation · 54s](#user-content-aegislake) · [Fund pricing and Power BI](#user-content-two-more-investigations)
 
 ### LiquidityIQ
 
