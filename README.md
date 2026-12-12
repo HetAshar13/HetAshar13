@@ -1,4 +1,4 @@
-# Het Ashar
+# Het Hargovind Ashar
 
 I build data pipelines for financial systems. My favorite part is tracing a number on a screen back to the events that produced it.
 
