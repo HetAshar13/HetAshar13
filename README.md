@@ -4,9 +4,9 @@ I build data pipelines for financial systems. My favorite part is tracing a numb
 
 | [Nasdaq ITCH · LiquidityIQ](https://github.com/HetAshar13/itch-data-pipeline) | [Card reconciliation · AegisLake](https://github.com/HetAshar13/AegisLake) |
 | --- | --- |
-| [![Order book showing 42,500 of 50,000 shares covered](https://raw.githubusercontent.com/HetAshar13/itch-data-pipeline/main/reports/linkedin_assets/liquidityiq_execution_cost_lab.png)](https://github.com/HetAshar13/itch-data-pipeline) | [![A €100 settlement and a €99.90 ledger posting](https://raw.githubusercontent.com/HetAshar13/AegisLake/main/docs/images/original.png)](https://github.com/HetAshar13/AegisLake) |
-| **Can I price all 50,000 shares?** In the synthetic example, five price levels cover 42,500. The other 7,500 stay unpriced. | **Where did ten cents go?** Replaying a duplicate changes none of the 11 assessments. A corrected ledger entry changes exactly one. |
-| [40-second demo · MP4](https://raw.githubusercontent.com/HetAshar13/itch-data-pipeline/main/reports/linkedin_assets/liquidityiq.mp4) | [54-second demo · MP4](https://raw.githubusercontent.com/HetAshar13/AegisLake/main/docs/images/aegislake.mp4) |
+| https://github.com/user-attachments/assets/bb213598-5d6a-43d1-8069-1234526de62e | https://github.com/user-attachments/assets/966c302f-efd1-46be-b158-bdee4cf40031 |
+| **Can I price all 50,000 shares?** Five price levels cover 42,500 shares in this synthetic order book. I leave 7,500 unpriced. | **Where did ten cents go?** In this synthetic case, a duplicate leaves all 11 assessments unchanged. A ledger correction changes one. |
+| [Download MP4 · 40 seconds](https://raw.githubusercontent.com/HetAshar13/itch-data-pipeline/main/reports/linkedin_assets/liquidityiq.mp4) | [Download MP4 · 54 seconds](https://raw.githubusercontent.com/HetAshar13/AegisLake/main/docs/images/aegislake.mp4) |
 
 In a separate run on the University of Luxembourg’s Iris cluster, my SPY pipeline scanned **29,156,757 feed messages** and wrote **614,578 order book snapshots**. The [run report](https://github.com/HetAshar13/itch-data-pipeline/blob/main/reports/final_evidence_report.md) shows how I checked the Parquet output.
 
